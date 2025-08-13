@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(echo $JAVA_HOME)",
+      "Bash(where java)"
+    ],
+    "deny": []
+  }
+}
