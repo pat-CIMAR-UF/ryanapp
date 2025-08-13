@@ -2,7 +2,8 @@
   "permissions": {
     "allow": [
       "Bash(echo $JAVA_HOME)",
-      "Bash(where java)"
+      "Bash(where java)",
+      "Bash(git add:*)"
     ],
     "deny": []
   }
