@@ -24,7 +24,15 @@ data class Player(
     val wins: Int,
     val favoriteCommander: String = "N/A",
     val favoriteColors: String = "N/A",
-    val commanders: List<String> = emptyList()
+    val commanders: List<String> = emptyList(),
+    val commanderUsage: Map<String, CommanderUsageInfo> = emptyMap()
+)
+
+data class CommanderUsageInfo(
+    val commanderName: String,
+    val colors: List<String>, // Color names like "White", "Blue", etc.
+    val timesPlayed: Int,
+    val lastPlayedTimestamp: Long
 )
 
 @OptIn(ExperimentalMaterial3Api::class)
@@ -266,10 +274,10 @@ fun PlayerDetailsDialog(
 @Composable
 fun ManagePlayersScreenPreview() {
     val samplePlayers = listOf(
-        Player("Alice", 15, 3),
-        Player("Bob", 8, 1),
-        Player("Charlie", 22, 7),
-        Player("Diana", 12, 4)
+        Player("Alice", 15, 3, commanderUsage = emptyMap()),
+        Player("Bob", 8, 1, commanderUsage = emptyMap()),
+        Player("Charlie", 22, 7, commanderUsage = emptyMap()),
+        Player("Diana", 12, 4, commanderUsage = emptyMap())
     )
     
     ManagePlayersScreen(players = samplePlayers)

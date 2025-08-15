@@ -3,6 +3,13 @@
     "allow": [
       "Bash(echo $JAVA_HOME)",
       "Bash(where java)",
+      "Bash(git add:*)",
+      "Bash(.gradlew build)",
+      "Bash(./gradlew:*)",
+      "Bash(find:*)",
+      "Bash(mv:*)",
+      "Bash(rm:*)",
+      "Bash(grep:*)",
       "Bash(git add:*)"
     ],
     "deny": []
